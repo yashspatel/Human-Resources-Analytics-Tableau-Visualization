@@ -1,5 +1,7 @@
 # Human Resources Analytics - Tableau Visualization
 
+![HR analytics: the Tableau dashboard showing employee attrition](images/banner.png)
+
 ![image](https://github.com/yashspatel/Human-Resources-Analytics-Tableau-Visualization/blob/main/HR%20Analytics%20Dashboard.png)
 This interactive dashboard offers a comprehensive view of key HR metrics and insights, empowering organizational decision-making.
 
